@@ -1,110 +1,195 @@
-![GitHub](https://img.shields.io/github/license/puneethreddyhc/online-shopping-system-advanced)
-![](https://visitor-badge.glitch.me/badge?page_id=puneethreddyhc.onlineadv)
+# Online Shopping System
 
-<a href="https://www.buymeacoffee.com/josephindieka" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="195" height="55"></a>
+A comprehensive e-commerce web application built with PHP and MySQL, featuring a complete online shopping experience with advanced admin management capabilities.
 
-> ## Updated project with extra Features like List Orders, add Reviews, updated routing, resolved search bug is available for Premium 
+## Overview
 
+This online shopping system provides a full-featured e-commerce platform that allows customers to browse products, manage their shopping cart, place orders, and track their purchases. The system includes a sophisticated admin panel for managing products, users, orders, and overall store operations.
 
-<h3>Things I code with</h3>
-<p>
-  <img alt="html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
-  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-  <img alt="Mysql" src="https://img.shields.io/badge/MySQL-00000F?style=flat-square&logo=mysql&logoColor=white" />
-  <img alt="postgresql" src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
-  <img alt="Css" src="https://img.shields.io/badge/CSS-239120?&style=flat-square&logo=css3&logoColor=white" />
-  <img alt="Styled Components" src="https://img.shields.io/badge/-Styled_Components-db7092?style=flat-square&logo=styled-components&logoColor=white" />
-  <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />
-  
-</p>
-<h1>Projects We develop</h1>
+## Features
 
-<ul>
-	<li><b>Python</b></li>
-	<li><b>Django</b></li>
-	<li><b>PHP and MYSQL</b></li>
-	<li><b>Dart</b></li>
-	<li><b>Flutter</b></li>
-	<li><b>Data Entry</b></li>
-</ul>
-<h2> Projects with installation support and code explaination for Premium contact gmail: indiekaj@gmail.com or visit</h2>
+### Customer Features
+- **User Registration & Authentication** - Secure user registration and login system
+- **Product Browsing** - Browse products by categories with search and filter functionality
+- **Shopping Cart** - Add/remove items, update quantities, and manage cart contents
+- **Product Reviews** - Rate and review products
+- **Order Management** - Place orders and track order history
+- **Wishlist** - Save favorite products for later
+- **Newsletter Subscription** - Stay updated with latest offers and products
+- **Responsive Design** - Mobile-friendly interface
 
-# Installation
+### Admin Features
+- **Dashboard** - Comprehensive overview of store statistics
+- **Product Management** - Add, edit, delete, and manage product inventory
+- **User Management** - Manage customer accounts and permissions
+- **Order Management** - Process and track customer orders
+- **Supplier Management** - Manage product suppliers
+- **Sales Analytics** - Daily sales reports and analytics
+- **Category Management** - Organize products into categories
 
-1. Install XAMPP or WAMPP.
+## Technology Stack
 
-2. Open XAMPP Control panal and start [apache] and [mysql] .
+### Backend
+- **PHP** - Server-side scripting language
+- **MySQL** - Database management system
+- **Apache** - Web server (via XAMPP/WAMPP)
 
-3. Download project from github(https://github.com/indieka900/online-shopping-system-php.git)  
-    OR follow gitbash commands
-    
-    i>cd C:\\xampp\htdocs\
-    
-    ii>git clone https://github.com/indieka900/online-shopping-system-php.git
-    
-4. extract files in C:\\xampp\htdocs\.
+### Frontend
+- **HTML5** - Markup language
+- **CSS3** - Styling and responsive design
+- **JavaScript** - Client-side interactivity
+- **jQuery** - JavaScript library for DOM manipulation
+- **Bootstrap** - CSS framework for responsive design
 
-5. open link localhost/phpmyadmin
+### Additional Libraries & Tools
+- **Material Dashboard** - Admin panel UI framework
+- **Font Awesome** - Icon library
+- **Slick Carousel** - Product image sliders
+- **SweetAlert** - Enhanced alert dialogs
+- **PayForm** - Payment form validation
 
-6. click on new at side navbar.
+## Project Structure
 
-7. give a database name as (onlineshop) hit on create button.
+```
+online-shopping-system/
+├── admin/                          # Admin panel
+│   ├── admin/                      # Core admin functionality
+│   │   ├── assets/                 # Admin assets (CSS, JS, images)
+│   │   ├── includes/               # Database connection files
+│   │   ├── index.php               # Admin dashboard
+│   │   ├── products_list.php       # Product management
+│   │   ├── manageuser.php          # User management
+│   │   ├── orders.php              # Order management
+│   │   └── ...                     # Other admin modules
+│   ├── assets/                     # Admin UI assets
+│   ├── login.php                   # Admin login
+│   └── server/                     # Server-side processing
+├── css/                            # Frontend stylesheets
+├── js/                             # JavaScript files
+├── img/                            # Website images
+├── product_images/                 # Product image uploads
+├── database/                       # Database schema
+│   └── onlineshop.sql              # Database structure
+├── index.php                       # Homepage
+├── products.php                    # Product listing
+├── product.php                     # Product details
+├── cart.php                        # Shopping cart
+├── checkout.php                    # Checkout process
+├── login.php                       # User login
+├── register.php                    # User registration
+├── config.php                      # Database configuration
+└── db.php                          # Database connection
+```
 
-8. after creating database name click on import.
+## Database Schema
 
-9. browse the file in directory[online-shopping-system/database/onlineshop.sql].
+The system uses a MySQL database with the following main tables:
+- `admin_info` - Admin user credentials
+- `brands` - Product brands
+- `categories` - Product categories
+- `products` - Product information
+- `register` - Customer accounts
+- `orders` - Order information
+- `cart` - Shopping cart items
+- `user_info` - Extended user information
 
-10. after importing successfully.
+## Installation
 
-11. open any browser and type http://localhost/online-shopping-system.
+### Prerequisites
+- XAMPP or WAMPP server
+- Web browser
+- Text editor (optional)
 
-12. first register and then login
+### Setup Instructions
 
-13. admin login details  Email=admin@gmail.com or username = admin and Password=123456789.
+1. **Install XAMPP/WAMPP**
+   - Download and install XAMPP from [https://www.apachefriends.org/](https://www.apachefriends.org/)
 
-14. normal user login details email=test@test.com and password=Joseph900
+2. **Start Services**
+   - Open XAMPP Control Panel
+   - Start Apache and MySQL services
 
-## If you like my project 
-Bye me Cup of coffee
+3. **Download Project**
+   ```bash
+   cd C:\xampp\htdocs\
+   git clone https://github.com/oeilsimple/online-shopping-system-php.git
+   ```
 
+4. **Database Setup**
+   - Open [http://localhost/phpmyadmin](http://localhost/phpmyadmin)
+   - Create a new database named `onlineshop`
+   - Import the SQL file: `database/onlineshop.sql`
 
-## visit my other repository with different admin pages with below link
-https://github.com/indieka900/Food-Delivery-System-PHP
+5. **Configuration**
+   - Update database credentials in `config.php` and `db.php` if needed
 
-https://github.com/indieka900/rental-booking
+6. **Access Application**
+   - Visit [http://localhost/online-shopping-system](http://localhost/online-shopping-system)
 
-##  If you like my project hit a star button
+### Default Login Credentials
 
+**Admin Access:**
+- Email: `admin@gmail.com`
+- Username: `admin`
+- Password: `123456789`
 
+**Test User:**
+- Email: `test@test.com`
+- Password: `Joseph900`
 
-# Screenshots
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/adduser.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/adminproductadd.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/manageuser.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/manageuseradmin.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/productlistadmin.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/productlist.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/cartpage.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/homepage.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/loginmodal.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/mainpage.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/productpage.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/productzoom.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/registermodal.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/searchfilter.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/searchpage.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/store.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/storepage.png)
-![Image of adduser](https://github.com/PuneethReddyHC/online-shopping-with-advanced-admin-page/blob/master/screenshot/storepage1.png)
+## Usage
 
+### For Customers
+1. **Registration** - Create a new account or login with existing credentials
+2. **Browse Products** - Explore products by categories or use search functionality
+3. **Add to Cart** - Select products and add them to your shopping cart
+4. **Checkout** - Complete your purchase with the checkout process
+5. **Track Orders** - View your order history and track current orders
 
+### For Administrators
+1. **Login** - Access admin panel with admin credentials
+2. **Manage Products** - Add new products, update existing ones, manage inventory
+3. **Process Orders** - View and process customer orders
+4. **User Management** - Manage customer accounts and permissions
+5. **Analytics** - View sales reports and store analytics
 
+## Security Features
 
-
+- **Password Encryption** - User passwords are encrypted using MD5 hashing
+- **SQL Injection Prevention** - Input sanitization using `mysqli_real_escape_string()`
+- **Session Management** - Secure session handling for user authentication
+- **Admin Access Control** - Separate admin authentication system
 
 ## Contributing
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
 
-Please make sure to update tests as appropriate.
+Contributions are welcome! Please follow these steps:
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/new-feature`)
+3. Commit your changes (`git commit -am 'Add new feature'`)
+4. Push to the branch (`git push origin feature/new-feature`)
+5. Create a Pull Request
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## Screenshots
+
+### Homepage
+![Homepage](screenshot/homepage.png)
+
+### Product Listing
+![Product List](screenshot/productlist.png)
+
+### Shopping Cart
+![Cart Page](screenshot/cartpage.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshot/manageuseradmin.png)
+
+### Product Management
+![Product Management](screenshot/productlistadmin.png)
+
+### User Management
+![User Management](screenshot/manageuser.png)
